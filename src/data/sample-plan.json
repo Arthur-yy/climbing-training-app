@@ -1,0 +1,427 @@
+{
+  "schemaVersion": 1,
+  "id": "sample",
+  "name": "示例计划",
+  "description": "演示数据结构用的示例内容，只含上肢、手指和核心。之后换成你自己的计划。",
+  "exercises": [
+    {
+      "id": "arm-circles",
+      "name": "肩部绕环",
+      "category": "mobility",
+      "notes": "前后各绕，幅度从小到大"
+    },
+    {
+      "id": "band-pull-apart",
+      "name": "弹力带 pull-apart",
+      "category": "shoulder",
+      "equipment": "弹力带",
+      "notes": "肩胛骨向后夹"
+    },
+    {
+      "id": "scap-pull",
+      "name": "肩胛引体",
+      "category": "pull",
+      "equipment": "单杠",
+      "notes": "手臂伸直，只动肩胛；上下杠踩凳子"
+    },
+    {
+      "id": "hb-ramp",
+      "name": "指力板渐进热身",
+      "category": "fingers",
+      "equipment": "hangboard 20mm",
+      "notes": "脚踩支撑，逐组减少脚上的承重"
+    },
+    {
+      "id": "hb-repeaters",
+      "name": "Repeaters",
+      "category": "fingers",
+      "equipment": "hangboard 20mm",
+      "notes": "half crimp，脚踩支撑调强度"
+    },
+    {
+      "id": "hb-max",
+      "name": "Max hangs",
+      "category": "fingers",
+      "equipment": "hangboard 20mm",
+      "notes": "接近极限但每次都能挂满"
+    },
+    {
+      "id": "pull-up",
+      "name": "引体向上",
+      "category": "pull",
+      "equipment": "单杠",
+      "notes": "全程控制；上下杠踩凳子"
+    },
+    {
+      "id": "ext-rot",
+      "name": "弹力带外旋",
+      "category": "shoulder",
+      "equipment": "弹力带",
+      "notes": "肘贴身体"
+    },
+    {
+      "id": "hollow",
+      "name": "Hollow body hold",
+      "category": "core",
+      "notes": "腰贴地"
+    },
+    {
+      "id": "forearm-stretch",
+      "name": "前臂拉伸",
+      "category": "mobility"
+    },
+    {
+      "id": "lat-stretch",
+      "name": "背阔拉伸",
+      "category": "mobility"
+    },
+    {
+      "id": "hb-repeaters-55",
+      "name": "指力板 5/5",
+      "category": "fingers",
+      "equipment": "hangboard",
+      "notes": "挂 5 秒、歇 5 秒；下板踩凳子，不要跳"
+    },
+    {
+      "id": "hb-pullup",
+      "name": "指力板引体",
+      "category": "pull",
+      "equipment": "hangboard",
+      "notes": "背部热身；下板踩凳子，不要跳"
+    },
+    {
+      "id": "gym-pullup",
+      "name": "引体向上",
+      "category": "pull",
+      "equipment": "单杠",
+      "notes": "下杠踩凳子，不要跳"
+    },
+    {
+      "id": "rehab-bike",
+      "name": "单车",
+      "category": "rehab",
+      "equipment": "健身车",
+      "notes": "轻松骑"
+    },
+    {
+      "id": "rehab-squat",
+      "name": "双腿蹲到 90 度",
+      "category": "rehab",
+      "notes": "按 physio 的要求做，次数先按默认"
+    },
+    {
+      "id": "rehab-balance",
+      "name": "左腿单腿站（扶着）",
+      "category": "rehab",
+      "notes": "一定扶着"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "today-fingers-pullups",
+      "name": "指力板 + 引体 10×10",
+      "focus": "指力板 5/5 → 指力板引体热背 → 引体 10×10（休息时做简单康复）→ 腿部康复",
+      "blocks": [
+        {
+          "id": "t-fingers",
+          "title": "指力板",
+          "phase": "main",
+          "restAfterSec": 60,
+          "items": [
+            {
+              "exerciseId": "hb-repeaters-55",
+              "sets": 4,
+              "reps": 6,
+              "workSec": 5,
+              "repRestSec": 5,
+              "setRestSec": 120,
+              "cue": "下板踩凳子，不要跳"
+            }
+          ]
+        },
+        {
+          "id": "t-hb-back",
+          "title": "指力板练背（热身）",
+          "phase": "warmup",
+          "restAfterSec": 180,
+          "items": [
+            {
+              "exerciseId": "hb-pullup",
+              "sets": 4,
+              "reps": 7,
+              "workSec": null,
+              "repRestSec": 0,
+              "setRestSec": 120,
+              "cue": "下板踩凳子，不要跳"
+            }
+          ],
+          "restAfterTask": "去健身房"
+        },
+        {
+          "id": "t-pullups-1",
+          "title": "引体 10×10：第 1–5 组",
+          "phase": "main",
+          "restAfterSec": 300,
+          "items": [
+            {
+              "exerciseId": "gym-pullup",
+              "sets": 5,
+              "reps": 10,
+              "workSec": null,
+              "repRestSec": 0,
+              "setRestSec": 90,
+              "cue": "下杠踩凳子，不要跳",
+              "restTasks": [
+                "heel slides",
+                "弹力带伸膝",
+                "提踵",
+                "glute bridge"
+              ]
+            }
+          ],
+          "restAfterTask": "轻松骑单车"
+        },
+        {
+          "id": "t-pullups-2",
+          "title": "引体 10×10：第 6–10 组",
+          "phase": "main",
+          "restAfterSec": 180,
+          "items": [
+            {
+              "exerciseId": "gym-pullup",
+              "sets": 5,
+              "reps": 10,
+              "workSec": null,
+              "repRestSec": 0,
+              "setRestSec": 90,
+              "cue": "下杠踩凳子，不要跳",
+              "restTasks": [
+                "heel slides",
+                "弹力带伸膝",
+                "提踵",
+                "glute bridge"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t-legs",
+          "title": "腿：康复（重点）",
+          "phase": "accessory",
+          "restAfterSec": 0,
+          "items": [
+            {
+              "exerciseId": "rehab-bike",
+              "sets": 1,
+              "reps": 1,
+              "workSec": 600,
+              "repRestSec": 0,
+              "setRestSec": 60
+            },
+            {
+              "exerciseId": "rehab-squat",
+              "sets": 3,
+              "reps": 10,
+              "workSec": null,
+              "repRestSec": 0,
+              "setRestSec": 60
+            },
+            {
+              "exerciseId": "rehab-balance",
+              "sets": 3,
+              "reps": 1,
+              "workSec": 30,
+              "repRestSec": 0,
+              "setRestSec": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sample-full",
+      "name": "示例：指力 + 背肩 + 核心",
+      "focus": "完整流程演示：热身 → 指力板 → 拉 → 肩 → 核心 → 放松",
+      "blocks": [
+        {
+          "id": "warmup",
+          "title": "热身",
+          "phase": "warmup",
+          "restAfterSec": 60,
+          "items": [
+            {
+              "exerciseId": "arm-circles",
+              "sets": 1,
+              "reps": 1,
+              "workSec": 60,
+              "repRestSec": 0,
+              "setRestSec": 0
+            },
+            {
+              "exerciseId": "band-pull-apart",
+              "sets": 2,
+              "reps": 15,
+              "workSec": null,
+              "repRestSec": 0,
+              "setRestSec": 30
+            },
+            {
+              "exerciseId": "scap-pull",
+              "sets": 2,
+              "reps": 8,
+              "workSec": null,
+              "repRestSec": 0,
+              "setRestSec": 60
+            },
+            {
+              "exerciseId": "hb-ramp",
+              "sets": 3,
+              "reps": 1,
+              "workSec": 10,
+              "repRestSec": 0,
+              "setRestSec": 60,
+              "load": "脚上承重逐组减少"
+            }
+          ]
+        },
+        {
+          "id": "fingers",
+          "title": "指力板",
+          "phase": "main",
+          "restAfterSec": 180,
+          "items": [
+            {
+              "exerciseId": "hb-max",
+              "sets": 4,
+              "reps": 1,
+              "workSec": 10,
+              "repRestSec": 0,
+              "setRestSec": 180,
+              "load": "自重"
+            },
+            {
+              "exerciseId": "hb-repeaters",
+              "sets": 3,
+              "reps": 6,
+              "workSec": 7,
+              "repRestSec": 3,
+              "setRestSec": 180,
+              "load": "自重，脚踩支撑"
+            }
+          ]
+        },
+        {
+          "id": "pulling",
+          "title": "背和肩",
+          "phase": "main",
+          "restAfterSec": 120,
+          "items": [
+            {
+              "exerciseId": "pull-up",
+              "sets": 4,
+              "reps": 5,
+              "workSec": null,
+              "repRestSec": 0,
+              "setRestSec": 150
+            },
+            {
+              "exerciseId": "ext-rot",
+              "sets": 2,
+              "reps": 12,
+              "workSec": null,
+              "repRestSec": 0,
+              "setRestSec": 45
+            }
+          ]
+        },
+        {
+          "id": "core",
+          "title": "核心",
+          "phase": "accessory",
+          "restAfterSec": 60,
+          "items": [
+            {
+              "exerciseId": "hollow",
+              "sets": 3,
+              "reps": 1,
+              "workSec": 30,
+              "repRestSec": 0,
+              "setRestSec": 45
+            }
+          ]
+        },
+        {
+          "id": "cooldown",
+          "title": "放松",
+          "phase": "cooldown",
+          "restAfterSec": 0,
+          "items": [
+            {
+              "exerciseId": "forearm-stretch",
+              "sets": 1,
+              "reps": 1,
+              "workSec": 60,
+              "repRestSec": 0,
+              "setRestSec": 0
+            },
+            {
+              "exerciseId": "lat-stretch",
+              "sets": 1,
+              "reps": 1,
+              "workSec": 60,
+              "repRestSec": 0,
+              "setRestSec": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-test",
+      "name": "快速试用（约 1 分钟）",
+      "focus": "试一下计时和语音：几次短悬挂、一组手动动作、一次核心",
+      "blocks": [
+        {
+          "id": "q-fingers",
+          "title": "指力板",
+          "phase": "main",
+          "restAfterSec": 10,
+          "items": [
+            {
+              "exerciseId": "hb-repeaters",
+              "sets": 2,
+              "reps": 3,
+              "workSec": 5,
+              "repRestSec": 3,
+              "setRestSec": 10
+            }
+          ]
+        },
+        {
+          "id": "q-rest",
+          "title": "拉和核心",
+          "phase": "accessory",
+          "restAfterSec": 0,
+          "items": [
+            {
+              "exerciseId": "pull-up",
+              "sets": 1,
+              "reps": 3,
+              "workSec": null,
+              "repRestSec": 0,
+              "setRestSec": 10
+            },
+            {
+              "exerciseId": "hollow",
+              "sets": 1,
+              "reps": 1,
+              "workSec": 10,
+              "repRestSec": 0,
+              "setRestSec": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
